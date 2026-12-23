@@ -1,0 +1,6 @@
+{
+  "name": "Nilam — Tamil Nadu Travel Explorer",
+  "description": "Discover hidden gems, local food trails, and quiet tea spots across Tamil Nadu with visit timings, budgets in rupees, and custom destination photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

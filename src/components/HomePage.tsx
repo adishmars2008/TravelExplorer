@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { HERO_MOUNTAINS_BEACH } from '../data/places';
+import homeImage from './pics/home.jpeg';
 import { PageRoute } from '../types/place';
 
 interface HomePageProps {
@@ -11,12 +11,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
     <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       {/* Big Hero Image of Mountains and Beach */}
       <section className="relative overflow-hidden rounded-3xl border border-[#e2e8f0] bg-[#0f172a] min-h-[430px] sm:min-h-[520px] flex items-end">
-        <img
-          src={HERO_MOUNTAINS_BEACH}
-          alt="Lush green coastal mountains rising beside a sunny golden beach and crystal blue ocean"
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
+<img
+  src={homeImage}
+  alt="Beautiful travel destination"
+  className="absolute inset-0 h-full w-full object-cover"
+/>
         <div
           className="absolute inset-0 bg-gradient-to-t from-[#0f172a]/85 via-[#0f172a]/40 to-[#0f172a]/15"
           aria-hidden="true"

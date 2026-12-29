@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import homeImage from './pics/home.jpeg';
+import HomeImage from './pics/Home.jpeg';
 import type { PageRoute } from '../types/place';
 
 interface AboutPageProps {
@@ -14,7 +14,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
         {/* About Page Image */}
         <div className="md:col-span-6 overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white aspect-[4/3]">
           <img
-            src={homeImage}
+            src={HomeImage}
             alt="Travel Explorer mountain and beach"
             className="h-full w-full object-cover"
           />

@@ -3,16 +3,16 @@ import type { Place } from '../types/place';
 
 import Kanyakumari from './pics/KanyaKumari.jpeg';
 import Goa from './pics/Goa.jpeg';
-import Manali from './pics/manali.jpeg';
+import Manali from './pics/Manali.jpeg';
 import Ooty from './pics/Ooty.jpeg';
-import Pondicherry from './pics/pondicherry.jpeg';
+import Pondicherry from './pics/Pondicherry.jpeg';
 // Separate images for each destination
 const placeImages: Record<string, string> = {
-  Kanyakumari: Kanyakumari,
-  Goa: Goa,
-  Manali: Manali,
-  Ooty: Ooty,
-  Pondicherry: Pondicherry,
+  kanyakumari: Kanyakumari,
+  goa: Goa,
+  manali: Manali,
+  ooty: Ooty,
+  pondicherry: Pondicherry,
 };
 
 interface PlacesPageProps {
@@ -43,8 +43,8 @@ export function PlacesPage({
       <div className="mt-9 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {places.map((place) => {
           const localImage =
-            placeImages[place.id.toLowerCase()] ||
-            placeImages[place.name.toLowerCase()];
+             placeImages[place.name.trim().toLowerCase()] ||
+             placeImages[place.id.trim().toLowerCase()];
 
           return (
             <article

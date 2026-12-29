@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import homeImage from './pics/home.jpeg';
+import HomeImage from './pics/Home.jpeg';
 import { PageRoute } from '../types/place';
 
 interface HomePageProps {
@@ -12,7 +12,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       {/* Big Hero Image of Mountains and Beach */}
       <section className="relative overflow-hidden rounded-3xl border border-[#e2e8f0] bg-[#0f172a] min-h-[430px] sm:min-h-[520px] flex items-end">
 <img
-  src={homeImage}
+  src={HomeImage}
   alt="Beautiful travel destination"
   className="absolute inset-0 h-full w-full object-cover"
 />

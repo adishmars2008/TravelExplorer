@@ -3,9 +3,9 @@ import type { Place } from '../types/place';
 
 import Kanyakumari from './pics/KanyaKumari.jpeg';
 import Goa from './pics/Goa.jpeg';
-import Manali from './pics/Manali.jpeg';
+import Manali from './pics/manali.jpeg';
 import Ooty from './pics/Ooty.jpeg';
-import Pondicherry from './pics/Pondicherry.jpeg';
+import Pondicherry from './pics/pondicherry.jpeg';
 // Separate images for each destination
 const placeImages: Record<string, string> = {
   kanyakumari: Kanyakumari,

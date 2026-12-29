@@ -9,11 +9,11 @@ import Pondicherry from './pics/Pondicherry.jpeg';
 
 // Separate images for each destination
 const placeImages: Record<string, string> = {
-  kanyakumari: Kanyakumari,
-  goa: Goa,
-  manali: Manali,
-  ooty: Ooty,
-  pondicherry: Pondicherry,
+  Kanyakumari: Kanyakumari,
+  Goa: Goa,
+  Manali: Manali,
+  Ooty: Ooty,
+  Pondicherry: Pondicherry,
 };
 
 interface PlacesPageProps {

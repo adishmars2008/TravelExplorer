@@ -13,6 +13,19 @@ import { Place, PlaceImage } from '../types/place';
 import { formatRupees } from '../utils/placeStorage';
 import { compressImageFile } from '../utils/storage';
 
+import Kanyakumari from './pics/KanyaKumari.jpeg';
+import Goa from './pics/Goa.jpeg';
+import Manali from './pics/manali.jpeg';
+import Ooty from './pics/Ooty.jpeg';
+import Pondicherry from './pics/pondicherry.jpeg';
+const localImages: Record<string, string> = {
+  kanyakumari: Kanyakumari,
+  goa: Goa,
+  manali: Manali,
+  ooty: Ooty,
+  pondicherry: Pondicherry,
+};
+
 interface PlaceDetailPageProps {
   place: Place;
   onBack: () => void;
@@ -35,9 +48,28 @@ export function PlaceDetailPage({
   const [processing, setProcessing] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
-  const images = place.images;
-  const safeIndex = Math.min(activeIndex, Math.max(0, images.length - 1));
-  const current = images[safeIndex];
+  const localImage =
+  localImages[place.name.trim().toLowerCase()] ||
+  localImages[place.id.trim().toLowerCase()];
+
+const images: PlaceImage[] = [
+  ...(localImage
+    ? [{
+        id: `default-${place.id}`,
+        url: localImage,
+        caption: place.name,
+        isUserAdded: false,
+      }]
+    : []),
+  ...(place.images ?? []),
+];
+
+const safeIndex = Math.min(
+  activeIndex,
+  Math.max(0, images.length - 1)
+);
+
+const current = images[safeIndex];
 
   const handleFileChange = async (file?: File) => {
     if (!file) return;

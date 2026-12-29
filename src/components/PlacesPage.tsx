@@ -1,11 +1,11 @@
 import { Calendar, IndianRupee } from 'lucide-react';
 import type { Place } from '../types/place';
 
-import Kanyakumari from './pics/kanyakumari.jpeg';
-import Goa from './pics/goa.jpeg';
-import Manali from './pics/manali.jpeg';
-import Ooty from './pics/ooty.jpeg';
-import Pondicherry from './pics/pondicherry.jpeg';
+import Kanyakumari from './pics/Kanyakumari.jpeg';
+import Goa from './pics/Goa.jpeg';
+import Manali from './pics/Manali.jpeg';
+import Ooty from './pics/Ooty.jpeg';
+import Pondicherry from './pics/Pondicherry.jpeg';
 
 // Separate images for each destination
 const placeImages: Record<string, string> = {
@@ -14,7 +14,6 @@ const placeImages: Record<string, string> = {
   manali: Manali,
   ooty: Ooty,
   pondicherry: Pondicherry,
-  pondichery: Pondicherry,
 };
 
 interface PlacesPageProps {
